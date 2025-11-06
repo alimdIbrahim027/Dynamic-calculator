@@ -1,0 +1,5 @@
+{
+  "name": "Dynamic Calculator",
+  "description": "A sleek and modern calculator that allows you to perform addition, subtraction, multiplication, or division on a dynamic list of numbers. Easily add or remove number fields and see the result calculated in real-time.",
+  "requestFramePermissions": []
+}
